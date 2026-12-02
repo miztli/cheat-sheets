@@ -56,3 +56,9 @@ Extending the base capabilities: The built-in tools are the foundation. You can 
     - Hooks: Automate workflows with hooks.
     - Subagents: Agents to delegate tasks.
     - Claude in chrome for web interaction.
+
+### Add MPC servers
+
+Atlassian MCP: `claude mcp add --transport sse atlassian https://mcp.atlassian.com/v1/sse --scope project`
+
+Google drive: `claude mcp add --transport http google-drive https://drivemcp.googleapis.com/mcp/v1`
